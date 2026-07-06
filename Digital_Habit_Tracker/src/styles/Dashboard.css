@@ -1,0 +1,9 @@
+.dashboard {
+  width: 80%;
+  margin: auto;
+  padding: 20px;
+}
+
+.dashboard h1 {
+  text-align: center;
+}
